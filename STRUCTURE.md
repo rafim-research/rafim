@@ -1,6 +1,6 @@
 # Full Repository Structure
 
-Complete file listing for the anonymized `rafim` repository:
+Complete file listing for the `rafim` repository:
 
 ```text
 rafim/
